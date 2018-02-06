@@ -1,6 +1,6 @@
 # Welcome to the GRB_curve_fit wiki
 
-## Adding some formula using the Google API:
+## Adding some mathematical formulas using the Google API:
 
 Example 1:
 
